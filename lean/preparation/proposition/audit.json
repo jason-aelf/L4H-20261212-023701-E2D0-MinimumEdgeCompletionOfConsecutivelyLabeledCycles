@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Lengths one and two use the stated small simple cycles. The positivity assumption excludes length zero.",
+      "clause": "fixed-cycle",
+      "conclusion": "Both attainment and comparison concern extensions of this particular cycle with its labeled order fixed.",
+      "definitions": "The finite vertex type numbers the vertices from zero. Adding one gives the labels, and the indexed cycle fixes their circular order.",
+      "dependencies": "Cycle construction and graph inclusion use Mathlib. The frozen proposition writes the positive domain and label shift explicitly.",
+      "hypotheses": "The length is positive and each admissible simple graph contains the cycle edges on the same vertex type.",
+      "nonvacuity": "For every allowed length the complete simple graph is an extension and realizes every required sum on connected sets.",
+      "quantifiers": "The candidate is a function of length, and its conditions apply to every positive natural length.",
+      "scope_and_credit": "Sections One and Two establish the labeling convention and Section Five retains that order when edges are added.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Singleton and full vertex sets are allowed. The full set realizes the upper endpoint because the cycle is retained.",
+      "clause": "complete-sums",
+      "conclusion": "The sum of exactly the witness vertices’ labels equals the requested integer and the vertices induce a connected graph.",
+      "definitions": "The triangular number sums the labels from one through the length. Connectivity is evaluated in the induced subgraph.",
+      "dependencies": "The frozen target uses natural division of the even product for the triangular number, finite-set summation, and Mathlib induced connectivity.",
+      "hypotheses": "The index begins at one and has the triangular number as its inclusive upper bound. The witness set is nonempty.",
+      "nonvacuity": "In the complete simple graph all nonempty sets induce connected graphs and consecutive labels cover the required subset sums.",
+      "quantifiers": "For each admissible graph, each integer sum in the inclusive positive range gets its own finite witness set.",
+      "scope_and_credit": "Section One supplies the range and Section Five replaces consecutive vertices by connected vertex sets and defines their label sum.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When the original cycle is complete its edge set difference is empty and it has cost zero, including the one- and two-vertex cases.",
+      "clause": "added-edges",
+      "conclusion": "The cardinality of the supergraph edge set minus the original edge set is the cost compared with the proposed minimum.",
+      "definitions": "An added edge is an unordered edge in the supergraph absent from the original cycle. The cardinality counts each edge once.",
+      "dependencies": "Mathlib simple-graph edge sets represent unordered edges. Set difference and natural cardinality express the cost.",
+      "hypotheses": "The graph retains all original edges as a separate feasibility requirement, and the vertex set remains fixed.",
+      "nonvacuity": "The edge set is finite on the fixed finite vertex type. Complete extensions exist and thus at least one feasible cost is available.",
+      "quantifiers": "The count applies separately to each graph considered for attainment or in the universal lower bound.",
+      "scope_and_credit": "The paper asks for the number of new edges and its eight-cycle example counts the single inserted edge.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The definition is for a given length. The authors expressly include lengths one and two among the complete cases.",
+      "clause": "small-cycles",
+      "conclusion": "The single label suffices for one vertex. The two singletons and their connected pair realize the entire two-vertex range.",
+      "definitions": "The one-vertex simple cycle has no loop. The two-vertex simple cycle has the single edge joining its vertices.",
+      "dependencies": "The frozen statement uses the Mathlib simple cycle on the finite vertex type and all positive natural lengths.",
+      "hypotheses": "The same fixed labeling and connected-sum requirements apply in both cases with the stated small-cycle convention.",
+      "nonvacuity": "The original cycle is feasible at each of these two lengths and displays cost zero.",
+      "quantifiers": "The universal range includes one and two, each with its own finite cycle vertex type.",
+      "scope_and_credit": "Section One lists these complete cycles at the start of printed page two. The eight-vertex example motivates the general question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A complete original cycle provides cost zero. The source gives a one-edge witness at length eight.",
+      "clause": "attainment",
+      "conclusion": "Some feasible graph has an added-edge cost exactly equal to the proposed value for the current length.",
+      "definitions": "A feasible witness retains the original cycle and realizes the required sums. Its cost is the number of additional edges.",
+      "dependencies": "The two extremal branches use the same local feasibility and cost definitions from this frozen proposition.",
+      "hypotheses": "The witness is a simple graph on the same labeled vertices and satisfies the full connected-sum property.",
+      "nonvacuity": "The complete simple graph is feasible at each positive length, and the proposed cost must have its own feasible witness.",
+      "quantifiers": "The target quantifies over one candidate function. For each positive length the existential graph can depend on that length.",
+      "scope_and_credit": "Section Five asks for the number itself. The manuscript requires an exact value and the Lean branch verifies candidate attainment.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A feasible zero-edge extension forces minimum zero. At length eight the paper’s incompleteness example excludes zero.",
+      "clause": "optimality",
+      "conclusion": "The candidate cost is no larger than the cost of each feasible graph. Attainment and this lower bound give the exact minimum.",
+      "definitions": "Feasibility includes preserving the original cycle and realizing the required sums. Cost includes only additional edges.",
+      "dependencies": "The comparison uses the same feasible set and cost as the witness branch and the usual order on natural counts.",
+      "hypotheses": "The comparison graph must be feasible and is otherwise arbitrary on the fixed vertex set.",
+      "nonvacuity": "The attainable graph is one of the graphs covered by the universal comparison, and these conditions determine one value at each length.",
+      "quantifiers": "For every positive length the lower bound ranges over all simple graphs on the same finite vertex set.",
+      "scope_and_credit": "This lower bound is part of the exact problem on printed page five. The eventual bound in the separate question on page six is an upper bound.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a93b180c269fc3ad313009bb9d3181d1fb39ab976300316f779f25d0935eabb8",
+  "repository": "lean4human/L4H-20261212-023701-E2D0-MinimumEdgeCompletionOfConsecutivelyLabeledCycles",
+  "reviewer_operation": "site-review-0fgmfjG4A8jE12SchJWmRpOS3I7q3TpHkO3G4ZDtmlw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The question after the eight-cycle example and the definition below Figure Two ask for the minimum at each fixed length. Sections One, Two, and Five specify the cyclic labels, inclusive sum range and connected witnesses. The frozen manuscript requires attainment and a lower bound against every feasible extension. The full answer identifies the candidate value for each length. The exact eight-vertex example and the separate eventual budget question delimit the cited prior results.",
+  "source_digest": "2ec61d6f1badbf3277b90ccb743557d9eb10000f769bb4a217e2a5480ff9ae7a",
+  "target_id": "proposition"
+}

@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-023701-E2D0-MinimumEdgeCompletionOfConsecutivelyLabeledCycles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $C_n$ have its vertices labeled $1,2,\\ldots,n$ in that cyclic order. Set $T_n=\\sum_{i=1}^n i=n(n+1)/2$. A simple graph $G$ on the same labeled vertices is complete in the sense of Marotti and Needleman if for every integer $k$ with $1\\le k\\le T_n$, some nonempty vertex set $S$ induces a connected subgraph of $G$ and has label sum $\\sum_{v\\in S}v=k$.\n\nDetermine $\\mathrm{mEC}(n)$, the minimum number of added edges needed to make $C_n$ complete in this sense. Give an exact value as a function of $n$. Prove that for each $n$ there is a complete supergraph of $C_n$ with exactly that many added edges and that every complete supergraph of $C_n$ on the same vertices has at least that many.",
+          "title": "Minimum edge completion number of a consecutively labeled cycle",
+          "value": "The exact minimum measures how many new edges a cycle with a fixed labeling needs to realize every sum on a connected vertex set."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，设 $C_n$ 的顶点沿环依次标为 $1,2,\\ldots,n$，并令 $T_n=\\sum_{i=1}^n i=n(n+1)/2$。若对每个满足 $1\\le k\\le T_n$ 的整数 $k$，都存在一个非空顶点集 $S$，使得 $S$ 在同一标号顶点集上的简单图 $G$ 中诱导的子图连通，且标号和为 $\\sum_{v\\in S}v=k$，则称 $G$ 满足 Marotti 与 Needleman 定义的完备性。\n\n确定 $\\mathrm{mEC}(n)$，即使 $C_n$ 达到上述完备性所需的最少新增边数。给出它关于 $n$ 的确切取值。证明对每个 $n$，都有一个包含 $C_n$ 的完备图恰好使用这么多条新增边，并且同一顶点集上每个包含 $C_n$ 的完备图至少需要这么多条新增边。",
+          "title": "顺序标号环的最少加边数",
+          "value": "精确最小值衡量固定标号的环需要添加多少条边，才能用连通顶点集实现规定范围内的每个标号和。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jessica Marotti",
+          "Jonathan Needleman"
+        ],
+        "locator": "Section Five, printed page five, the question after the eight-cycle example and the definition below Figure Two.",
+        "path": "README.md",
+        "prior_credit": "Marotti and Needleman pose the minimum edge completion problem and give the exact value for the eight-vertex cycle. Their first theorem gives a positive lower bound from eight vertices onward, and their first proposition gives an upper bound. The Trureturing formalization gives a square-root upper bound and proves the related eventual bound for every positive denominator.",
+        "revision": "8a47c617ea62d6eb9ff34065ee163f7b24a8d94c",
+        "sha256": "2ec61d6f1badbf3277b90ccb743557d9eb10000f769bb4a217e2a5480ff9ae7a"
+      },
+      "state": "preparing",
+      "target_digest": "893814286761e62fb41fe68719db3bba7c76bc36c51a24d8ec181844325fbd12"
+    }
+  }
 }

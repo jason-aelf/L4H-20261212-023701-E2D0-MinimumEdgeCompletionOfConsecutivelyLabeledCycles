@@ -24,6 +24,30 @@
           "value": "精确最小值衡量固定标号的环需要添加多少条边，才能用连通顶点集实现规定范围内的每个标号和。"
         }
       },
+      "review": {
+        "boundary_cases": "The positive-length range includes one vertex without edges and two vertices joined by one edge. The paper gives the exact value one for the eight-cycle.",
+        "correspondence": {
+          "conclusion": "At each positive length one feasible graph attains the proposed cost, and every feasible graph has cost at least the proposed value.",
+          "correspondence": "The finite index plus one gives the label. Finite vertex sets give induced connected witnesses, and cardinality of the edge set difference gives the cost.",
+          "definitions": "The paper fixes the cyclic labeling, triangular range, connected vertex sets, and label sums. New edges are counted among the original vertices.",
+          "hypotheses": "The length is positive, and the simple completion graph retains the labeled vertex set and edges of the specified cycle.",
+          "reviewer": "site-review-0fgmfjG4A8jE12SchJWmRpOS3I7q3TpHkO3G4ZDtmlw",
+          "scope": "The manuscript requests a specific value at every positive length. The Lean proposition verifies attainment and optimality for the candidate function. A full answer supplies a concrete value or determining characterization.",
+          "source_statement": "Section Five on printed page five asks how many edges are needed to make a cycle complete. The definition below Figure Two specifies the minimum at a given cycle length."
+        },
+        "dependencies": "The target imports Mathlib for simple cycles, finite vertices, induced connectivity, finite sums, edge sets, and natural cardinality.",
+        "domains": "Lengths and edge counts are natural numbers. The requested positive integer sums correspond to the bounded natural indices in the target.",
+        "evidence": {
+          "audit_sha256": "795a5359fff7cb9108c0e010e54796011ef8a7e2a9be47e8dd126b40a8f5b6f6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a93b180c269fc3ad313009bb9d3181d1fb39ab976300316f779f25d0935eabb8"
+        },
+        "nonvacuity": "The complete simple graph contains the cycle. Consecutive labels realize every positive sum up to their total by nonempty subsets, each of which induces a connected graph there.",
+        "preparer": "site-publication-8a47c617ea62d6eb9ff34065ee163f7b24a8d94c",
+        "reviewer": "site-review-0fgmfjG4A8jE12SchJWmRpOS3I7q3TpHkO3G4ZDtmlw",
+        "source_sha256": "2ec61d6f1badbf3277b90ccb743557d9eb10000f769bb4a217e2a5480ff9ae7a",
+        "target_digest": "893814286761e62fb41fe68719db3bba7c76bc36c51a24d8ec181844325fbd12"
+      },
       "source": {
         "authors": [
           "Jessica Marotti",
@@ -35,7 +59,7 @@
         "revision": "8a47c617ea62d6eb9ff34065ee163f7b24a8d94c",
         "sha256": "2ec61d6f1badbf3277b90ccb743557d9eb10000f769bb4a217e2a5480ff9ae7a"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "893814286761e62fb41fe68719db3bba7c76bc36c51a24d8ec181844325fbd12"
     }
   }
